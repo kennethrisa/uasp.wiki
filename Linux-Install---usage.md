@@ -28,6 +28,8 @@ nano plugins.json
 ```
 ## Usages:
 
+On first run, it will only add the plugins to the list, run it again to with -c to check discord alert.
+
 ```
 ./uasp.sh -i # Init, creates config.sh file, add your path to your plugins folder
 ./uasp.sh -c # It will only checks for updates, and if alerts is enabled in config.sh, it will notify
