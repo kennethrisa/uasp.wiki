@@ -11,6 +11,19 @@ sudo yum install jq -y
 
 ## Download and install
 
+```
+# Download and set correct permission
+curl -sSL https://raw.githubusercontent.com/kennethrisa/uasp/master/src/uasp.sh --output uasp.sh && chmod 700 uasp.sh
+
+./uasp.sh -i
+# Edit config.sh and add your path to plugins_dir="" to your plugin folder
+
+# Check your plugins
+./uasp.sh -c
+
+# After it has finish check, nano plugins.json and you can set/see what plugin you want or don't want to autoupdate.
+nano plugins.json
+```
 ## Usages:
 
 ```
