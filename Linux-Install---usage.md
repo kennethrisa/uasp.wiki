@@ -54,6 +54,8 @@ enable_alerts=false # true or false. Needs to be true to enable notification to 
 
 ## example plugins.json list
 Here you can see plugin the different for a plugin that exist on Umod and one that does not
+
+If you have a custom plugin that has the same name as one of Umod, set flag: is_umod to false
 ```
 [
   {
