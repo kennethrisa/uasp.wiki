@@ -19,6 +19,10 @@ sudo yum install jq -y
 ./uasp.sh -u # Updates plugins that has flag: autoupdate_plugin: true
 ./uasp.sh -v # Gets version
 ./uasp.sh --uasp-update # Download latest UASP from github, if version is newer
+
+If you add a new plugin after it has run, it will auto add it to the list, but every first time it finds it, it will only add it, and never update.
+So, if you have never run the script, and you have -u flag, you will have to run the command again, and then it will update plugins if it finds any newer version.
+It has also a slight delay on 5 sec on every plugin, this is due to not being rate limit, so if you have alots of plugin, it might take a few min.
 ```
 
 ## config.sh
@@ -53,3 +57,12 @@ Here you can see plugin the different for a plugin that exist on Umod and one th
   }
 ]
 ```
+
+## Crontab example
+```
+# Run every full hour
+# Only checks for updates / notify if alert is enabled
+0 * * * * /bin/bash /home/rust/script/uasp.sh -c
+
+# Run every full hour and auto updates plugins
+0 * * * * /bin/bash /home/rust/script/uasp.sh -u
