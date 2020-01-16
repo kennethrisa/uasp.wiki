@@ -23,6 +23,8 @@ curl -sSL https://raw.githubusercontent.com/kennethrisa/uasp/master/src/uasp.sh 
 
 # After it has finish check, nano plugins.json and you can set/see what plugin you want or don't want to autoupdate.
 nano plugins.json
+
+# When you running first time, it will say version on the latest on, this is for, the script does not know which version your plugin are on, it just checks checksum if its a newer one.
 ```
 ## Usages:
 
